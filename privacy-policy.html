@@ -3,478 +3,386 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - MQTT Nova Broker</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Privacy Policy for the MQTT Nova Broker Android application.">
+    <title>Privacy Policy | MQTT Nova Broker</title>
     <style>
+        :root {
+            color-scheme: dark;
+            --background: #090b0f;
+            --text: #f5f7fb;
+            --muted: #9ca6b5;
+            --quiet: #697485;
+            --accent: #45c7ff;
+            --accent-strong: #2b8cff;
+            --content-width: 880px;
+        }
+
         * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
-            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.65;
-            color: #FFFFFF;
-            background: #0f0f1a;
             min-height: 100vh;
+            background:
+                radial-gradient(circle at 74% 5%, rgba(43, 140, 255, 0.13), transparent 30rem),
+                var(--background);
+            color: var(--text);
+            font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 17px;
+            line-height: 1.75;
+            text-rendering: optimizeLegibility;
         }
 
-        .header {
-            background: #0f0f1a;
-            padding: 24px 20px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
+        a {
+            color: var(--text);
+            text-decoration-color: var(--accent);
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
         }
 
-        .header-content {
-            max-width: 900px;
-            margin: 0 auto;
+        a:hover,
+        a:focus-visible {
+            color: var(--accent);
+        }
+
+        .topbar,
+        main,
+        footer {
+            width: min(calc(100% - 48px), var(--content-width));
+            margin-inline: auto;
+        }
+
+        .topbar {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            padding-block: 28px;
         }
 
-        .back-btn {
-            color: #FFFFFF;
+        .back-link {
+            color: var(--muted);
+            font-size: 0.86rem;
+            font-weight: 750;
+            letter-spacing: 0.08em;
             text-decoration: none;
-            font-size: 1.1em;
-            font-weight: 500;
-            padding: 8px 16px;
-            background: rgba(255, 255, 255, 0.06);
-            border-radius: 10px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            transition: all 0.2s;
+            text-transform: uppercase;
         }
 
-        .back-btn:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(255, 255, 255, 0.15);
+        .product-name {
+            color: var(--quiet);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
         }
 
-        .header-title {
-            font-size: 1.3em;
-            font-weight: 600;
-            color: #FFFFFF;
-            letter-spacing: -0.4px;
+        .hero {
+            display: grid;
+            padding-block: 52px 68px;
         }
 
-        .header-spacer {
-            width: 80px;
+        .logo {
+            width: clamp(150px, 25vw, 230px);
+            height: auto;
+            margin-bottom: 34px;
+            object-fit: contain;
         }
 
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
+        .eyebrow,
+        .section-number {
+            color: var(--accent);
+            font-weight: 850;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
         }
 
-        .intro-card {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 14px;
-            padding: 24px;
-            margin-bottom: 32px;
-            text-align: center;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+        .eyebrow {
+            font-size: 0.76rem;
         }
 
-        .logo-image {
-            width: 140px;
-            height: 140px;
-            margin: 0 auto 20px;
-            display: block;
-            border-radius: 20px;
+        .section-number {
+            font-size: clamp(1.15rem, 2vw, 1.45rem);
+            line-height: 1;
         }
 
-        .page-title {
-            font-size: 2.2em;
-            margin-bottom: 12px;
+        h1 {
+            max-width: 760px;
+            margin-block: 14px 24px;
+            font-size: clamp(3.4rem, 10vw, 7rem);
+            font-weight: 900;
+            letter-spacing: -0.075em;
+            line-height: 0.9;
+        }
+
+        .lead {
+            max-width: 680px;
+            color: #c4cad4;
+            font-size: clamp(1.05rem, 2vw, 1.28rem);
+            font-weight: 560;
+            line-height: 1.55;
+        }
+
+        .updated {
+            margin-top: 34px;
+            color: var(--quiet);
+            font-size: 0.82rem;
             font-weight: 700;
-            letter-spacing: -1px;
-            color: #FFFFFF;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
         }
 
-        .page-subtitle {
-            font-size: 1.05em;
-            color: rgba(255, 255, 255, 0.6);
-            font-weight: 500;
+        section {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 16px;
+            padding-block: 46px;
         }
 
-        .last-updated {
-            background: rgba(26, 26, 36, 0.95);
-            padding: 16px 20px;
-            border-radius: 12px;
-            margin-bottom: 28px;
-            font-size: 0.95em;
-            color: rgba(255, 255, 255, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+        .section-copy {
+            min-width: 0;
         }
 
-        .last-updated strong {
-            color: #FFFFFF;
-            font-weight: 600;
+        h2 {
+            margin-bottom: 22px;
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            font-weight: 860;
+            letter-spacing: -0.045em;
+            line-height: 1.05;
         }
 
-        .section {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 14px;
-            padding: 24px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+        h3 {
+            margin-block: 30px 10px;
+            color: var(--text);
+            font-size: 1rem;
+            font-weight: 820;
+            letter-spacing: -0.01em;
         }
 
-        .section h2 {
-            color: #FFFFFF;
-            font-size: 1.4em;
-            margin-bottom: 16px;
-            font-weight: 600;
-            letter-spacing: -0.5px;
+        p,
+        li {
+            color: var(--muted);
         }
 
-        .section p {
-            margin-bottom: 14px;
-            font-size: 1em;
-            color: rgba(255, 255, 255, 0.75);
-            font-weight: 400;
-            line-height: 1.65;
+        p + p {
+            margin-top: 18px;
         }
 
-        .section ul {
-            margin-left: 20px;
-            margin-bottom: 14px;
+        ul {
+            margin-top: 16px;
+            padding-left: 1.2rem;
         }
 
-        .section li {
-            margin-bottom: 8px;
-            color: rgba(255, 255, 255, 0.75);
-            font-size: 1em;
-            padding-left: 4px;
+        li {
+            margin-block: 9px;
+            padding-left: 8px;
         }
 
-        .section a {
-            color: #FFFFFF;
-            text-decoration: underline;
-            text-decoration-thickness: 1px;
-            text-underline-offset: 2px;
-            transition: opacity 0.2s;
+        li::marker {
+            color: var(--accent);
         }
 
-        .section a:hover {
-            opacity: 0.7;
+        strong {
+            color: var(--text);
+            font-weight: 780;
         }
 
-        .footer {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 14px;
-            padding: 28px 24px;
-            text-align: center;
-            margin-top: 32px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .footer p {
-            color: rgba(255, 255, 255, 0.5);
-            font-size: 0.9em;
-            margin-bottom: 10px;
-        }
-
-        .footer a {
-            color: rgba(255, 255, 255, 0.7);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .footer a:hover {
-            color: #FFFFFF;
+        footer {
+            padding-block: 72px 44px;
+            color: var(--quiet);
+            font-size: 0.85rem;
         }
 
         .footer-links {
             display: flex;
-            gap: 16px;
-            justify-content: center;
             flex-wrap: wrap;
+            gap: 12px 28px;
+            margin-bottom: 16px;
         }
 
-        /* Tablet styles (768px - 1024px) */
-        @media (max-width: 1024px) {
-            .logo-image {
-                width: 120px;
-                height: 120px;
-            }
-
-            .container {
-                padding: 35px 24px;
-            }
-
-            .section {
-                padding: 22px;
-            }
-        }
-
-        /* Mobile phone styles (< 768px) */
-        @media (max-width: 768px) {
+        @media (max-width: 680px) {
             body {
-                padding: 12px;
+                font-size: 16px;
             }
 
-            .header {
-                padding: 18px 14px;
+            .topbar,
+            main,
+            footer {
+                width: min(calc(100% - 32px), var(--content-width));
             }
 
-            .header-title {
-                font-size: 1.1em;
+            .topbar {
+                padding-block: 22px;
             }
 
-            .back-btn {
-                font-size: 0.9em;
-                padding: 7px 11px;
+            .product-name {
+                display: none;
             }
 
-            .header-spacer {
-                width: 50px;
+            .hero {
+                padding-block: 38px 56px;
             }
 
-            .container {
-                padding: 28px 14px;
+            h1 {
+                font-size: clamp(3.25rem, 18vw, 5rem);
             }
 
-            .logo-image {
-                width: 100px;
-                height: 100px;
-                margin-bottom: 16px;
+            section {
+                gap: 14px;
+                padding-block: 38px;
             }
 
-            .intro-card {
-                padding: 20px;
+            .section-number {
+                font-size: 1.1rem;
             }
 
-            .page-title {
-                font-size: 1.75em;
-            }
-
-            .page-subtitle {
-                font-size: 1em;
-            }
-
-            .last-updated {
-                padding: 14px 18px;
-                font-size: 0.9em;
-            }
-
-            .section {
-                padding: 20px;
-                margin-bottom: 16px;
-            }
-
-            .section h2 {
-                font-size: 1.25em;
-                margin-bottom: 14px;
-            }
-
-            .section p {
-                font-size: 0.95em;
-                margin-bottom: 12px;
-            }
-
-            .section li {
-                font-size: 0.95em;
-            }
-
-            .footer {
-                padding: 24px 20px;
-            }
-
-            .footer p {
-                font-size: 0.85em;
+            footer {
+                padding-top: 54px;
             }
         }
 
-        /* Small mobile phones (< 480px) */
-        @media (max-width: 480px) {
-            body {
-                padding: 8px;
-            }
-
-            .header {
-                padding: 16px 12px;
-            }
-
-            .header-title {
-                font-size: 1em;
-            }
-
-            .back-btn {
-                font-size: 0.85em;
-                padding: 6px 10px;
-            }
-
-            .container {
-                padding: 24px 12px;
-            }
-
-            .logo-image {
-                width: 80px;
-                height: 80px;
-            }
-
-            .intro-card {
-                padding: 18px;
-            }
-
-            .page-title {
-                font-size: 1.5em;
-            }
-
-            .section {
-                padding: 18px;
-            }
-
-            .section h2 {
-                font-size: 1.15em;
-            }
-
-            .section p,
-            .section li {
-                font-size: 0.9em;
-            }
-
-            .footer {
-                padding: 20px 16px;
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
             }
         }
     </style>
 </head>
 <body>
-    <div class="header">
-        <div class="header-content">
-            <a href="index.html" class="back-btn">&#8592; Back</a>
-            <h1 class="header-title">Privacy Policy</h1>
-            <div class="header-spacer"></div>
-        </div>
-    </div>
+    <header class="topbar">
+        <a class="back-link" href="index.html" aria-label="Back to MQTT Nova Broker">&larr; Back</a>
+        <span class="product-name">MQTT Nova Broker</span>
+    </header>
 
-    <div class="container">
-        <div class="intro-card">
-            <img src="icon.png" alt="MQTT Nova Broker Logo" class="logo-image">
-            <h1 class="page-title">Privacy Policy</h1>
-            <p class="page-subtitle">MQTT Nova Broker</p>
-        </div>
+    <main>
+        <header class="hero">
+            <img class="logo" src="mqtt_nova_broker_logo.png" alt="MQTT Nova Broker logo">
+            <p class="eyebrow">Privacy &amp; data</p>
+            <h1>Privacy Policy</h1>
+            <p class="lead">This policy explains how MQTT Nova Broker processes local broker data and how Google Mobile Ads processes limited data when advertising features are used.</p>
+            <p class="updated">Effective and last updated: August 2, 2026</p>
+        </header>
 
-        <div class="last-updated">
-            <strong>Last Updated:</strong> December 2025
-        </div>
-
-        <div class="section">
-            <h2>1. Information We Collect</h2>
-            <p>MQTT Nova Broker is designed with privacy in mind. The app operates entirely on your local device and network, and stores all data locally, including:</p>
-            <ul>
-                <li>Broker configuration settings (ports, authentication credentials)</li>
-                <li>Connected client information (client IDs, IP addresses)</li>
-                <li>Topic and subscription data</li>
-                <li>Message statistics and metrics</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>2. Data Storage</h2>
-            <p>All data is stored locally on your device using AsyncStorage. We do not collect, transmit, or store any of your data on external servers. Your MQTT broker operates entirely within your local network, and all configuration and message data remains under your control.</p>
-        </div>
-
-        <div class="section">
-            <h2>3. Network Communication</h2>
-            <p>MQTT Nova Broker facilitates communication between IoT devices on your local network. The app:</p>
-            <ul>
-                <li>Does not send any data to external servers</li>
-                <li>Operates only within your local network</li>
-                <li>Does not track or log message content beyond temporary processing</li>
-                <li>Does not require internet connectivity for basic operation</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>4. Permissions</h2>
-            <p>The app requires the following permissions to function:</p>
-            <ul>
-                <li><strong>Network Access:</strong> To operate as an MQTT broker and accept client connections on your local network</li>
-                <li><strong>WiFi State:</strong> To display your device's IP address for client connections</li>
-            </ul>
-            <p>MQTT Nova Broker does not access your:</p>
-            <ul>
-                <li>Camera or microphone</li>
-                <li>Contacts or calendar</li>
-                <li>Location or GPS</li>
-                <li>Files or media storage (beyond app data)</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>5. Third-Party Services</h2>
-            <p>MQTT Nova Broker does not integrate with third-party analytics, advertising, or tracking services. The app operates independently without sending data to external services.</p>
-        </div>
-
-        <div class="section">
-            <h2>6. Connected Devices</h2>
-            <p>When IoT devices connect to your MQTT broker, they may send and receive data according to their own functionality. MQTT Nova Broker acts only as a message broker and does not:</p>
-            <ul>
-                <li>Store message content permanently</li>
-                <li>Forward data to external servers</li>
-                <li>Analyze or process message content beyond routing</li>
-            </ul>
-            <p>You are responsible for ensuring the security of devices that connect to your broker.</p>
-        </div>
-
-        <div class="section">
-            <h2>7. Data Security</h2>
-            <p>To protect your MQTT broker and connected devices, we recommend:</p>
-            <ul>
-                <li>Enabling authentication with strong credentials</li>
-                <li>Using your broker only on trusted networks</li>
-                <li>Keeping your device's operating system updated</li>
-                <li>Using device security features (lock screen, encryption)</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>8. Children's Privacy</h2>
-            <p>MQTT Nova Broker does not knowingly collect personal information from children under 13 years of age. The app is designed for technical users managing IoT infrastructure and home automation systems.</p>
-        </div>
-
-        <div class="section">
-            <h2>9. Changes to Privacy Policy</h2>
-            <p>We may update this privacy policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. Changes will be reflected in the app and on this page with an updated "Last Updated" date.</p>
-        </div>
-
-        <div class="section">
-            <h2>10. Your Rights</h2>
-            <p>Since all data is stored locally on your device:</p>
-            <ul>
-                <li>You have full control over your data</li>
-                <li>You can delete all app data by uninstalling the app</li>
-                <li>You can clear specific data using the app's settings</li>
-                <li>You can stop the broker at any time to prevent new connections</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>11. Contact Us</h2>
-            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:</p>
-            <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
-        </div>
-
-        <div class="footer">
-            <p>&copy; 2025 MQTT Nova Broker. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="terms-of-service.html">Terms of Service</a>
-                <span style="color: rgba(255, 255, 255, 0.3);">|</span>
-                <a href="index.html">Home</a>
+        <section>
+            <p class="section-number">01</p>
+            <div class="section-copy">
+                <h2>Scope</h2>
+                <p>This Privacy Policy applies to the MQTT Nova Broker Android application, package name <strong>com.mqttnova.broker</strong>, provided by Raschebbi ("we", "us", or "the developer").</p>
+                <p>The app turns an Android phone or tablet into an MQTT broker for devices on the user's local network. Core broker operation does not require a developer account and does not upload broker configuration or MQTT message content to a server operated by us.</p>
             </div>
-        </div>
-    </div>
+        </section>
+
+        <section>
+            <p class="section-number">02</p>
+            <div class="section-copy">
+                <h2>Local broker data</h2>
+                <p>To provide its core functionality, the app processes the following information locally on the Android device:</p>
+                <ul>
+                    <li>broker settings, ports, authentication settings, alert rules, and app preferences;</li>
+                    <li>the device's local IP address and Wi-Fi network name;</li>
+                    <li>connected MQTT client identifiers and local network addresses;</li>
+                    <li>topics, subscriptions, connection events, and broker statistics; and</li>
+                    <li>MQTT message payloads while they are being routed between connected clients.</li>
+                </ul>
+                <p>This information is used only to operate the broker, show its status, provide alerts, and preserve user-selected settings. App settings remain in app-local storage until the user clears the app's data or uninstalls the app. MQTT message content is routed in memory and is not intentionally retained as a permanent message archive.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">03</p>
+            <div class="section-copy">
+                <h2>Local network communication</h2>
+                <p>The app accepts connections initiated by devices chosen by the user. MQTT clients may send identifiers, subscriptions, topics, and message content to the broker and may receive content routed by the broker. These transfers are controlled by the user and the connected clients; they are not sent to the developer.</p>
+                <p>The app offers both standard and TLS-enabled broker endpoints. Traffic sent through standard MQTT or WebSocket endpoints is not transport-encrypted. Users who require encrypted local traffic should use the MQTTS or secure WebSocket endpoints and configure their clients appropriately.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">04</p>
+            <div class="section-copy">
+                <h2>Google Mobile Ads</h2>
+                <p>The app integrates the <strong>Google Mobile Ads SDK (AdMob)</strong> to load and display advertising, including interstitial and rewarded advertising. Google provides this third-party service and processes data under its own policies.</p>
+                <p>According to Google's Mobile Ads SDK disclosure, the SDK automatically collects and shares:</p>
+                <ul>
+                    <li><strong>Approximate location</strong>, estimated from the device's IP address;</li>
+                    <li><strong>App interactions</strong>, such as app launches, taps, and ad or video interactions;</li>
+                    <li><strong>Diagnostic information</strong>, such as app and SDK performance information; and</li>
+                    <li><strong>Device or other identifiers</strong>, including the Android advertising ID, app set ID, and applicable device or account identifiers.</li>
+                </ul>
+                <p>Google uses this data for <strong>advertising or marketing, analytics, and fraud prevention, security, and compliance</strong>. Data handled by the Google Mobile Ads SDK is encrypted in transit using TLS. Google's processing, retention, and deletion practices are governed by Google's policies.</p>
+                <p>More information is available in Google's <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Google Play data disclosure for Mobile Ads</a> and <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">05</p>
+            <div class="section-copy">
+                <h2>Permissions</h2>
+                <h3>Network access</h3>
+                <p>Internet, network-state, Wi-Fi-state, and foreground-service permissions allow the app to operate the broker, accept client connections, display network status, run when placed in the background, and request ads.</p>
+                <h3>Location permission for Wi-Fi name</h3>
+                <p>On Android versions that restrict access to Wi-Fi information, the app may request precise location permission solely to read and display the connected Wi-Fi network name (SSID). The app does not use this permission to request GPS coordinates, and it does not send the SSID to the developer. Users may deny this optional permission; the Wi-Fi name may then be unavailable while core broker functionality remains available.</p>
+                <h3>Notifications and device operation</h3>
+                <p>Notification, wake-lock, and boot permissions support broker status notifications and user-configured background operation. These permissions are not used to create a developer-controlled user profile.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">06</p>
+            <div class="section-copy">
+                <h2>Choices and controls</h2>
+                <p>Users can stop the broker at any time, disconnect clients, clear app-local data through Android settings, or uninstall the app. Android also provides controls to reset or delete the advertising ID. Google advertising and personalization controls are available through <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a> and the device's Google settings.</p>
+                <p>MQTT Nova Broker does not provide user accounts. We therefore do not hold account data that can be deleted through an account-deletion request. Questions about this policy can be sent to the contact address below.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">07</p>
+            <div class="section-copy">
+                <h2>Security and retention</h2>
+                <p>We use the security controls provided by Android and use encrypted transport for data sent by the Google Mobile Ads SDK. No method of storage or network transmission is completely secure. Users are responsible for securing their local network, choosing strong broker credentials, and selecting TLS-enabled broker endpoints where appropriate.</p>
+                <p>Local settings are retained until changed, cleared, or removed by the user. Third-party data retention is determined by Google under its own policies.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">08</p>
+            <div class="section-copy">
+                <h2>Children</h2>
+                <p>MQTT Nova Broker is a technical network utility and is not directed to children under 13 or the minimum age required in their country. We do not knowingly ask children to provide personal information directly to us.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">09</p>
+            <div class="section-copy">
+                <h2>Changes</h2>
+                <p>We may update this policy when the app, its SDKs, or legal requirements change. The effective date at the top of this page will identify the latest version. Material changes will be reflected in the app's public disclosures where required.</p>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-number">10</p>
+            <div class="section-copy">
+                <h2>Contact</h2>
+                <p>For questions about this policy or the app's privacy practices, contact:</p>
+                <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav class="footer-links" aria-label="Legal links">
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="index.html">MQTT Nova Broker</a>
+        </nav>
+        <p>&copy; 2026 MQTT Nova Broker. All rights reserved.</p>
+    </footer>
 </body>
 </html>
