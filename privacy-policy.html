@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark">
-    <meta name="description" content="Privacy Policy for the MQTT Nova Broker Android application.">
-    <title>Privacy Policy | MQTT Nova Broker</title>
+    <meta name="description" content="Privacy Policy for MQTT Nova: MQTT Broker, multi-broker Client, and Studio on Android.">
+    <title>Privacy Policy | MQTT Nova</title>
+    <link rel="icon" type="image/png" href="icon.png">
     <style>
         :root {
             color-scheme: dark;
@@ -84,8 +85,10 @@
         }
 
         .hero {
+            min-height: 72vh;
             display: grid;
-            padding-block: 52px 68px;
+            align-content: center;
+            padding-block: 48px 112px;
         }
 
         .logo {
@@ -98,18 +101,10 @@
         .eyebrow,
         .section-number {
             color: var(--accent);
+            font-size: 0.76rem;
             font-weight: 850;
             letter-spacing: 0.18em;
             text-transform: uppercase;
-        }
-
-        .eyebrow {
-            font-size: 0.76rem;
-        }
-
-        .section-number {
-            font-size: clamp(1.15rem, 2vw, 1.45rem);
-            line-height: 1;
         }
 
         h1 {
@@ -140,9 +135,9 @@
 
         section {
             display: grid;
-            grid-template-columns: minmax(0, 1fr);
-            gap: 16px;
-            padding-block: 46px;
+            grid-template-columns: 88px minmax(0, 1fr);
+            gap: 22px;
+            padding-block: 58px;
         }
 
         .section-copy {
@@ -226,7 +221,8 @@
             }
 
             .hero {
-                padding-block: 38px 56px;
+                min-height: 66vh;
+                padding-block: 38px 76px;
             }
 
             h1 {
@@ -234,12 +230,13 @@
             }
 
             section {
-                gap: 14px;
-                padding-block: 38px;
+                grid-template-columns: 1fr;
+                gap: 12px;
+                padding-block: 44px;
             }
 
             .section-number {
-                font-size: 1.1rem;
+                font-size: 0.7rem;
             }
 
             footer {
@@ -256,50 +253,56 @@
 </head>
 <body>
     <header class="topbar">
-        <a class="back-link" href="index.html" aria-label="Back to MQTT Nova Broker">&larr; Back</a>
-        <span class="product-name">MQTT Nova Broker</span>
+        <a class="back-link" href="index.html" aria-label="Back to MQTT Nova">&larr; Back</a>
+        <span class="product-name">MQTT Nova</span>
     </header>
 
     <main>
         <header class="hero">
-            <img class="logo" src="mqtt_nova_broker_logo.png" alt="MQTT Nova Broker logo">
+            <img class="logo" src="mqtt-nova-logo.png" alt="MQTT Nova logo">
             <p class="eyebrow">Privacy &amp; data</p>
             <h1>Privacy Policy</h1>
-            <p class="lead">This policy explains how MQTT Nova Broker processes local broker data and how Google Mobile Ads processes limited data when advertising features are used.</p>
-            <p class="updated">Effective and last updated: August 2, 2026</p>
+            <p class="lead">This policy explains how MQTT Nova processes MQTT connections, local history, and Studio dashboards, and how optional external content, voice, support, and advertising services handle data.</p>
+            <p class="updated">Effective and last updated: October 24, 2026</p>
         </header>
 
         <section>
             <p class="section-number">01</p>
             <div class="section-copy">
                 <h2>Scope</h2>
-                <p>This Privacy Policy applies to the MQTT Nova Broker Android application, package name <strong>com.mqttnova.broker</strong>, provided by Raschebbi ("we", "us", or "the developer").</p>
-                <p>The app turns an Android phone or tablet into an MQTT broker for devices on the user's local network. Core broker operation does not require a developer account and does not upload broker configuration or MQTT message content to a server operated by us.</p>
+                <p>This Privacy Policy applies to the MQTT Nova Android application, package name <strong>com.mqttnova.broker</strong>, provided by Raschebbi ("we", "us", or "the developer").</p>
+                <p>MQTT Nova combines a local MQTT Broker, a Client for connecting to multiple brokers chosen by the user, and Studio dashboards, visualisations, and controls. These core features do not require an MQTT Nova account and do not upload broker profiles, dashboard configurations, or MQTT message content to a server operated by us. Connections to selected brokers and the optional third-party services described below involve network communication.</p>
             </div>
         </section>
 
         <section>
             <p class="section-number">02</p>
             <div class="section-copy">
-                <h2>Local broker data</h2>
+                <h2>Local app data and MQTT history</h2>
                 <p>To provide its core functionality, the app processes the following information locally on the Android device:</p>
                 <ul>
-                    <li>broker settings, ports, authentication settings, alert rules, and app preferences;</li>
+                    <li>Broker settings, ports, authentication settings, alert rules, and app preferences;</li>
+                    <li>Client broker profiles, connection settings, subscriptions, and favourites;</li>
+                    <li>Studio dashboards, card settings, source selections, and detected fields;</li>
                     <li>the device's local IP address and Wi-Fi network name;</li>
-                    <li>connected MQTT client identifiers and local network addresses;</li>
+                    <li>MQTT client identifiers and connection addresses;</li>
                     <li>topics, subscriptions, connection events, and broker statistics; and</li>
-                    <li>MQTT message payloads while they are being routed between connected clients.</li>
+                    <li>received and sent MQTT topics, payloads, timestamps, and available protocol metadata in local history.</li>
                 </ul>
-                <p>This information is used only to operate the broker, show its status, provide alerts, and preserve user-selected settings. App settings remain in app-local storage until the user clears the app's data or uninstalls the app. MQTT message content is routed in memory and is not intentionally retained as a permanent message archive.</p>
+                <p>This information supports connections, message routing and inspection, Auto Detect, dashboard visualisation, configured controls, alerts, and saved settings. Client passwords are stored using Android's secure credential storage. Ordinary profile metadata, including broker addresses and usernames, is stored separately in app-local storage.</p>
+                <p>MQTT history is stored in a local SQLite database with a configurable storage budget. The default budget is 2 GiB for the database file; temporary SQLite journal files may use additional space during writes. Oldest records may be removed as the budget is reached. Capture queues are bounded, so history is not guaranteed to be a complete archive of every message.</p>
             </div>
         </section>
 
         <section>
             <p class="section-number">03</p>
             <div class="section-copy">
-                <h2>Local network communication</h2>
-                <p>The app accepts connections initiated by devices chosen by the user. MQTT clients may send identifiers, subscriptions, topics, and message content to the broker and may receive content routed by the broker. These transfers are controlled by the user and the connected clients; they are not sent to the developer.</p>
-                <p>The app offers both standard and TLS-enabled broker endpoints. Traffic sent through standard MQTT or WebSocket endpoints is not transport-encrypted. Users who require encrypted local traffic should use the MQTTS or secure WebSocket endpoints and configure their clients appropriately.</p>
+                <h2>MQTT and optional external communication</h2>
+                <p>The local Broker accepts connections from MQTT clients. The Client connects to the local or internet brokers selected by the user. Connecting, subscribing, or publishing exchanges connection information, configured credentials, topics, and payloads with the selected broker and its authorised recipients. Studio controls can publish commands to their configured broker and topic. These MQTT transfers are not sent to the developer as part of the core app features. Third-party brokers handle data under their own policies.</p>
+                <p>The Broker offers standard and TLS-enabled endpoints, and the Client supports TCP, TLS, WebSocket, and secure WebSocket transports. Standard MQTT and WebSocket traffic is not transport-encrypted. Encryption depends on the selected transport and certificate configuration; use TLS-enabled connections with appropriate certificate trust for confidential traffic.</p>
+                <p>Optional RSS/Atom feeds and remote images are requested from the providers configured by the user. Those providers receive ordinary network-request information, such as the device's IP address. Links opened by the user are handled by the selected browser or external application.</p>
+                <p>Optional voice alerts use the installed Android text-to-speech engine. Depending on the selected engine and voice, alert text may be processed by that provider's online services. Alert text can include configured MQTT topics or message content.</p>
+                <p>Feedback opens the user's email application with the message they enter and app-version, build-version, and Android-version information. The user chooses whether to send it through their email provider. Information included in a sent support message is received at the contact address below.</p>
             </div>
         </section>
 
@@ -308,6 +311,7 @@
             <div class="section-copy">
                 <h2>Google Mobile Ads</h2>
                 <p>The app integrates the <strong>Google Mobile Ads SDK (AdMob)</strong> to load and display advertising, including interstitial and rewarded advertising. Google provides this third-party service and processes data under its own policies.</p>
+                <p>The app uses Google's consent platform to obtain advertising privacy information. When that platform permits ad requests, the app can initialise the Mobile Ads SDK and preload ads before an ad is displayed. Consent requests and permitted ad loading can therefore involve communication with Google even when no ad is currently visible.</p>
                 <p>According to Google's Mobile Ads SDK disclosure, the SDK automatically collects and shares:</p>
                 <ul>
                     <li><strong>Approximate location</strong>, estimated from the device's IP address;</li>
@@ -325,11 +329,11 @@
             <div class="section-copy">
                 <h2>Permissions</h2>
                 <h3>Network access</h3>
-                <p>Internet, network-state, Wi-Fi-state, and foreground-service permissions allow the app to operate the broker, accept client connections, display network status, run when placed in the background, and request ads.</p>
+                <p>Internet, network-state, Wi-Fi-state, and foreground-service permissions support the local Broker, connections to selected brokers, network status, configured background operation, optional external content, and advertising services.</p>
                 <h3>Location permission for Wi-Fi name</h3>
                 <p>On Android versions that restrict access to Wi-Fi information, the app may request precise location permission solely to read and display the connected Wi-Fi network name (SSID). The app does not use this permission to request GPS coordinates, and it does not send the SSID to the developer. Users may deny this optional permission; the Wi-Fi name may then be unavailable while core broker functionality remains available.</p>
                 <h3>Notifications and device operation</h3>
-                <p>Notification, wake-lock, and boot permissions support broker status notifications and user-configured background operation. These permissions are not used to create a developer-controlled user profile.</p>
+                <p>Notification, wake-lock, and boot permissions support Broker and Client status notifications and user-configured background operation. These permissions are not used to create a developer-controlled user profile.</p>
             </div>
         </section>
 
@@ -337,8 +341,9 @@
             <p class="section-number">06</p>
             <div class="section-copy">
                 <h2>Choices and controls</h2>
-                <p>Users can stop the broker at any time, disconnect clients, clear app-local data through Android settings, or uninstall the app. Android also provides controls to reset or delete the advertising ID. Google advertising and personalization controls are available through <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a> and the device's Google settings.</p>
-                <p>MQTT Nova Broker does not provide user accounts. We therefore do not hold account data that can be deleted through an account-deletion request. Questions about this policy can be sent to the contact address below.</p>
+                <p>Users can stop the Broker, disconnect Client connections, and remove saved Client profiles. Studio's Database screen allows deletion of individual history records or all stored MQTT history and adjustment of the history storage budget. Clearing live message activity or removing a Client profile does not delete its stored history; use the Database controls for that purpose.</p>
+                <p>Advertising privacy choices can be reopened through <strong>Privacy choices</strong> in app Settings or <strong>Manage privacy</strong> in Client Settings when Google's consent platform makes those options available. Android also provides controls to reset or delete the advertising ID. Google advertising and personalization controls are available through <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a> and the device's Google settings.</p>
+                <p>Users may clear app-local data through Android settings or uninstall the app. MQTT Nova does not provide user accounts. We therefore do not hold MQTT Nova account data that can be deleted through an account-deletion request. Questions about this policy or information voluntarily sent to us can be directed to the contact address below.</p>
             </div>
         </section>
 
@@ -346,8 +351,8 @@
             <p class="section-number">07</p>
             <div class="section-copy">
                 <h2>Security and retention</h2>
-                <p>We use the security controls provided by Android and use encrypted transport for data sent by the Google Mobile Ads SDK. No method of storage or network transmission is completely secure. Users are responsible for securing their local network, choosing strong broker credentials, and selecting TLS-enabled broker endpoints where appropriate.</p>
-                <p>Local settings are retained until changed, cleared, or removed by the user. Third-party data retention is determined by Google under its own policies.</p>
+                <p>We use the security controls provided by Android and use encrypted transport for data sent by the Google Mobile Ads SDK. No method of storage or network transmission is completely secure. Users are responsible for securing their devices and networks, choosing appropriate broker credentials, and selecting TLS-enabled connections where appropriate.</p>
+                <p>Local settings remain until changed, cleared, or removed. Stored MQTT history remains until deleted or removed under the database's storage budget; deleting records removes them from the app's history and is not a promise of secure physical erasure. Android backup or device-transfer settings may affect which ordinary settings are retained or restored. Third-party retention and deletion are governed by the relevant broker, content, voice, email, or advertising provider's policies.</p>
             </div>
         </section>
 
@@ -355,7 +360,7 @@
             <p class="section-number">08</p>
             <div class="section-copy">
                 <h2>Children</h2>
-                <p>MQTT Nova Broker is a technical network utility and is not directed to children under 13 or the minimum age required in their country. We do not knowingly ask children to provide personal information directly to us.</p>
+                <p>MQTT Nova is a technical network utility and is not directed to children under 13 or the minimum age required in their country. We do not knowingly ask children to provide personal information directly to us.</p>
             </div>
         </section>
 
@@ -380,9 +385,9 @@
     <footer>
         <nav class="footer-links" aria-label="Legal links">
             <a href="terms-of-service.html">Terms of Service</a>
-            <a href="index.html">MQTT Nova Broker</a>
+            <a href="index.html">MQTT Nova</a>
         </nav>
-        <p>&copy; 2026 MQTT Nova Broker. All rights reserved.</p>
+        <p>&copy; 2026 MQTT Nova. All rights reserved.</p>
     </footer>
 </body>
 </html>

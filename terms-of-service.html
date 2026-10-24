@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - MQTT Nova Broker</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Terms of Service - MQTT Nova</title>
+    <link rel="icon" type="image/png" href="icon.png">
     <style>
         * {
             margin: 0;
@@ -15,7 +13,7 @@
         }
 
         body {
-            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.65;
             color: #FFFFFF;
             background: #0f0f1a;
@@ -85,6 +83,7 @@
         .logo-image {
             width: 140px;
             height: 140px;
+            object-fit: contain;
             margin: 0 auto 20px;
             display: block;
             border-radius: 20px;
@@ -361,53 +360,56 @@
 
     <div class="container">
         <div class="intro-card">
-            <img src="icon.png" alt="MQTT Nova Broker Logo" class="logo-image">
+            <img src="mqtt-nova-logo.png" alt="MQTT Nova Logo" class="logo-image">
             <h1 class="page-title">Terms of Service</h1>
-            <p class="page-subtitle">MQTT Nova Broker</p>
+            <p class="page-subtitle">MQTT Nova</p>
         </div>
 
         <div class="last-updated">
-            <strong>Last Updated:</strong> December 2025
+            <strong>Last Updated:</strong> October 24, 2026
         </div>
 
         <div class="section">
             <h2>1. Acceptance of Terms</h2>
-            <p>By downloading, installing, or using MQTT Nova Broker ("the App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
+            <p>By downloading, installing, or using MQTT Nova ("the App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
         </div>
 
         <div class="section">
             <h2>2. License Grant</h2>
-            <p>MQTT Nova Broker grants you a personal, non-exclusive, non-transferable, revocable license to use the application on your devices for personal and commercial use in home automation and IoT applications, subject to these Terms.</p>
+            <p>MQTT Nova grants you a personal, non-exclusive, non-transferable, revocable license to use the application on your devices for personal and commercial use in home automation and IoT applications, subject to these Terms.</p>
         </div>
 
         <div class="section">
             <h2>3. Intended Use</h2>
-            <p>MQTT Nova Broker is designed to function as a local MQTT message broker for:</p>
+            <p>MQTT Nova combines a local MQTT Broker, a Client for connecting to multiple brokers, and Studio dashboards, visualisations, and controls for:</p>
             <ul>
                 <li>Home automation systems</li>
                 <li>IoT device communication</li>
                 <li>Personal and small-scale commercial projects</li>
                 <li>Development and testing of MQTT-based applications</li>
             </ul>
-            <p>The App is intended for use on private, secured networks only.</p>
+            <p>Use the App only with networks, brokers, and devices you are authorised to access. Client connections may use local or internet brokers chosen by you. Studio displays configured MQTT sources and can publish commands to configured brokers and topics.</p>
         </div>
 
         <div class="section">
             <h2>4. User Responsibilities</h2>
-            <p>As a user of MQTT Nova Broker, you are responsible for:</p>
+            <p>As a user of MQTT Nova, you are responsible for:</p>
             <ul>
                 <li>Securing your local network and connected devices</li>
                 <li>Configuring appropriate authentication settings</li>
                 <li>Managing devices and clients that connect to your broker</li>
+                <li>Choosing authorised Client destinations and protecting credentials used with third-party brokers</li>
+                <li>Checking Studio data sources, control topics, and command payloads before using them</li>
                 <li>Ensuring your use complies with all applicable local, state, national, and international laws</li>
                 <li>Backing up any critical configuration or data</li>
                 <li>Monitoring resource usage on your device</li>
             </ul>
+            <p>Dashboard observations and calculations are visualisation tools. Validate readings and control actions before relying on them for critical decisions or operating connected equipment.</p>
         </div>
 
         <div class="section">
             <h2>5. Prohibited Uses</h2>
-            <p>You agree NOT to use MQTT Nova Broker to:</p>
+            <p>You agree NOT to use MQTT Nova to:</p>
             <ul>
                 <li>Operate public or internet-facing MQTT services without proper security measures</li>
                 <li>Distribute malware or malicious payloads through connected devices</li>
@@ -421,45 +423,47 @@
 
         <div class="section">
             <h2>6. Security Disclaimer</h2>
-            <p>MQTT Nova Broker provides basic security features including authentication. However:</p>
+            <p>MQTT Nova provides configurable authentication and encrypted transport options. However:</p>
             <ul>
-                <li>The App does not provide encrypted connections (TLS/SSL) in this version</li>
+                <li>The Broker offers standard and TLS-enabled endpoints; the Client supports TCP, TLS, WebSocket, and secure WebSocket transports</li>
+                <li>Standard MQTT and WebSocket connections are not transport-encrypted; encryption depends on the selected transport and certificate configuration</li>
                 <li>You are responsible for network-level security</li>
-                <li>The App should only be used on trusted, private networks</li>
+                <li>Use TLS-enabled connections with appropriate certificate trust for confidential traffic</li>
                 <li>We recommend not exposing the broker to the public internet</li>
             </ul>
+            <p>The App stores MQTT history locally with a configurable database storage budget. Oldest records may be removed when that budget is reached, and bounded capture queues mean history is not guaranteed to contain every message. You can delete individual records or all stored history from Studio's Database screen. Clearing live activity or removing a Client profile does not delete stored history. See the <a href="privacy-policy.html">Privacy Policy</a> for data practices and controls.</p>
         </div>
 
         <div class="section">
             <h2>7. Intellectual Property</h2>
-            <p>MQTT Nova Broker and its original content, features, and functionality are owned by the developer and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. The MQTT protocol is an open standard maintained by OASIS.</p>
+            <p>MQTT Nova and its original content, features, and functionality are owned by the developer and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws, except for third-party components governed by their respective licences. Applicable third-party notices remain available in the App. The MQTT protocol is an open standard maintained by OASIS.</p>
         </div>
 
         <div class="section">
             <h2>8. Third-Party Devices and Services</h2>
-            <p>The App allows you to connect third-party IoT devices and services. We:</p>
+            <p>The App allows you to connect third-party IoT devices and brokers, including brokers on the internet. Optional RSS/Atom feeds, remote images, voice alerts, email feedback, and advertising involve the relevant content, text-to-speech, email, or advertising providers. These services have their own terms and privacy policies. We:</p>
             <ul>
                 <li>Are not responsible for the functionality or security of connected devices</li>
                 <li>Do not endorse or make any representations about third-party devices</li>
                 <li>Are not liable for any damages arising from device malfunctions or security issues</li>
             </ul>
-            <p>Your interactions with connected devices are solely between you and the device manufacturer.</p>
+            <p>Your interactions with third-party devices, brokers, and services are between you and the relevant manufacturer or service provider. Review their terms and policies before sending credentials, message content, or commands.</p>
         </div>
 
         <div class="section">
             <h2>9. Disclaimer of Warranties</h2>
-            <p>MQTT Nova Broker is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied, including but not limited to:</p>
+            <p>MQTT Nova is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied, including but not limited to:</p>
             <ul>
                 <li>Warranties of merchantability, fitness for a particular purpose, or non-infringement</li>
                 <li>Warranties that the App will be uninterrupted, error-free, or secure</li>
-                <li>Warranties regarding the reliability or availability of the broker service</li>
+                <li>Warranties regarding the reliability or availability of broker connections, stored history, or dashboard observations</li>
                 <li>Warranties that the App will meet your specific requirements</li>
             </ul>
         </div>
 
         <div class="section">
             <h2>10. Limitation of Liability</h2>
-            <p>To the maximum extent permitted by applicable law, MQTT Nova Broker and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to:</p>
+            <p>To the maximum extent permitted by applicable law, MQTT Nova and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to:</p>
             <ul>
                 <li>Loss of data, messages, or configurations</li>
                 <li>Device malfunctions or damage caused by connected IoT devices</li>
@@ -471,7 +475,7 @@
 
         <div class="section">
             <h2>11. Indemnification</h2>
-            <p>You agree to indemnify, defend, and hold harmless MQTT Nova Broker and its developers from any claims, damages, liabilities, costs, and expenses (including legal fees) arising from:</p>
+            <p>You agree to indemnify, defend, and hold harmless MQTT Nova and its developers from any claims, damages, liabilities, costs, and expenses (including legal fees) arising from:</p>
             <ul>
                 <li>Your use of the App</li>
                 <li>Your violation of these Terms</li>
@@ -512,7 +516,7 @@
         </div>
 
         <div class="footer">
-            <p>&copy; 2025 MQTT Nova Broker. All rights reserved.</p>
+            <p>&copy; 2026 MQTT Nova. All rights reserved.</p>
             <div class="footer-links">
                 <a href="privacy-policy.html">Privacy Policy</a>
                 <span style="color: rgba(255, 255, 255, 0.3);">|</span>
