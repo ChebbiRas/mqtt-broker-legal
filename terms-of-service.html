@@ -2,385 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - MQTT Nova</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="Terms of Service for MQTT Nova: MQTT Broker, multi-broker Client, and Studio on Android.">
+    <title>Terms of Service | MQTT Nova</title>
     <link rel="icon" type="image/png" href="icon.png">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.65;
-            color: #FFFFFF;
-            background: #0f0f1a;
-            min-height: 100vh;
-        }
-
-        .header {
-            background: #0f0f1a;
-            padding: 24px 20px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .header-content {
-            max-width: 900px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .back-btn {
-            color: #FFFFFF;
-            text-decoration: none;
-            font-size: 1.1em;
-            font-weight: 500;
-            padding: 8px 16px;
-            background: rgba(255, 255, 255, 0.06);
-            border-radius: 10px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            transition: all 0.2s;
-        }
-
-        .back-btn:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(255, 255, 255, 0.15);
-        }
-
-        .header-title {
-            font-size: 1.3em;
-            font-weight: 600;
-            color: #FFFFFF;
-            letter-spacing: -0.4px;
-        }
-
-        .header-spacer {
-            width: 80px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        .intro-card {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 14px;
-            padding: 24px;
-            margin-bottom: 32px;
-            text-align: center;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .logo-image {
-            width: 140px;
-            height: 140px;
-            object-fit: contain;
-            margin: 0 auto 20px;
-            display: block;
-            border-radius: 20px;
-        }
-
-        .page-title {
-            font-size: 2.2em;
-            margin-bottom: 12px;
-            font-weight: 700;
-            letter-spacing: -1px;
-            color: #FFFFFF;
-        }
-
-        .page-subtitle {
-            font-size: 1.05em;
-            color: rgba(255, 255, 255, 0.6);
-            font-weight: 500;
-        }
-
-        .last-updated {
-            background: rgba(26, 26, 36, 0.95);
-            padding: 16px 20px;
-            border-radius: 12px;
-            margin-bottom: 28px;
-            font-size: 0.95em;
-            color: rgba(255, 255, 255, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .last-updated strong {
-            color: #FFFFFF;
-            font-weight: 600;
-        }
-
-        .section {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 14px;
-            padding: 24px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .section h2 {
-            color: #FFFFFF;
-            font-size: 1.4em;
-            margin-bottom: 16px;
-            font-weight: 600;
-            letter-spacing: -0.5px;
-        }
-
-        .section p {
-            margin-bottom: 14px;
-            font-size: 1em;
-            color: rgba(255, 255, 255, 0.75);
-            font-weight: 400;
-            line-height: 1.65;
-        }
-
-        .section ul {
-            margin-left: 20px;
-            margin-bottom: 14px;
-        }
-
-        .section li {
-            margin-bottom: 8px;
-            color: rgba(255, 255, 255, 0.75);
-            font-size: 1em;
-            padding-left: 4px;
-        }
-
-        .section a {
-            color: #FFFFFF;
-            text-decoration: underline;
-            text-decoration-thickness: 1px;
-            text-underline-offset: 2px;
-            transition: opacity 0.2s;
-        }
-
-        .section a:hover {
-            opacity: 0.7;
-        }
-
-        .footer {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 14px;
-            padding: 28px 24px;
-            text-align: center;
-            margin-top: 32px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .footer p {
-            color: rgba(255, 255, 255, 0.5);
-            font-size: 0.9em;
-            margin-bottom: 10px;
-        }
-
-        .footer a {
-            color: rgba(255, 255, 255, 0.7);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .footer a:hover {
-            color: #FFFFFF;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        /* Tablet styles (768px - 1024px) */
-        @media (max-width: 1024px) {
-            .logo-image {
-                width: 120px;
-                height: 120px;
-            }
-
-            .container {
-                padding: 35px 24px;
-            }
-
-            .section {
-                padding: 22px;
-            }
-        }
-
-        /* Mobile phone styles (< 768px) */
-        @media (max-width: 768px) {
-            body {
-                padding: 12px;
-            }
-
-            .header {
-                padding: 18px 14px;
-            }
-
-            .header-title {
-                font-size: 1.1em;
-            }
-
-            .back-btn {
-                font-size: 0.9em;
-                padding: 7px 11px;
-            }
-
-            .header-spacer {
-                width: 50px;
-            }
-
-            .container {
-                padding: 28px 14px;
-            }
-
-            .logo-image {
-                width: 100px;
-                height: 100px;
-                margin-bottom: 16px;
-            }
-
-            .intro-card {
-                padding: 20px;
-            }
-
-            .page-title {
-                font-size: 1.75em;
-            }
-
-            .page-subtitle {
-                font-size: 1em;
-            }
-
-            .last-updated {
-                padding: 14px 18px;
-                font-size: 0.9em;
-            }
-
-            .section {
-                padding: 20px;
-                margin-bottom: 16px;
-            }
-
-            .section h2 {
-                font-size: 1.25em;
-                margin-bottom: 14px;
-            }
-
-            .section p {
-                font-size: 0.95em;
-                margin-bottom: 12px;
-            }
-
-            .section li {
-                font-size: 0.95em;
-            }
-
-            .footer {
-                padding: 24px 20px;
-            }
-
-            .footer p {
-                font-size: 0.85em;
-            }
-        }
-
-        /* Small mobile phones (< 480px) */
-        @media (max-width: 480px) {
-            body {
-                padding: 8px;
-            }
-
-            .header {
-                padding: 16px 12px;
-            }
-
-            .header-title {
-                font-size: 1em;
-            }
-
-            .back-btn {
-                font-size: 0.85em;
-                padding: 6px 10px;
-            }
-
-            .container {
-                padding: 24px 12px;
-            }
-
-            .logo-image {
-                width: 80px;
-                height: 80px;
-            }
-
-            .intro-card {
-                padding: 18px;
-            }
-
-            .page-title {
-                font-size: 1.5em;
-            }
-
-            .section {
-                padding: 18px;
-            }
-
-            .section h2 {
-                font-size: 1.15em;
-            }
-
-            .section p,
-            .section li {
-                font-size: 0.9em;
-            }
-
-            .footer {
-                padding: 20px 16px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="legal.css">
 </head>
 <body>
-    <div class="header">
-        <div class="header-content">
-            <a href="index.html" class="back-btn">&#8592; Back</a>
-            <h1 class="header-title">Terms of Service</h1>
-            <div class="header-spacer"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="brand" href="index.html" aria-label="MQTT Nova legal home">
+                <img src="icon.png" width="36" height="36" alt="">
+                <span>MQTT Nova</span>
+            </a>
+            <nav class="site-nav" aria-label="Legal navigation">
+                <a href="privacy-policy.html">Privacy</a>
+                <a href="terms-of-service.html" aria-current="page">Terms</a>
+                <a class="nav-contact" href="mailto:ahmedd.chebbi@gmail.com">Contact</a>
+            </nav>
         </div>
-    </div>
-
-    <div class="container">
-        <div class="intro-card">
-            <img src="mqtt-nova-logo.png" alt="MQTT Nova Logo" class="logo-image">
-            <h1 class="page-title">Terms of Service</h1>
-            <p class="page-subtitle">MQTT Nova</p>
-        </div>
-
-        <div class="last-updated">
-            <strong>Last Updated:</strong> October 24, 2026
-        </div>
-
-        <div class="section">
-            <h2>1. Acceptance of Terms</h2>
+    </header>
+    <main id="main" class="page document" tabindex="-1">
+        <header class="hero">
+            <p class="eyebrow">MQTT Nova / Terms &amp; responsibilities</p>
+            <h1>Terms of Service</h1>
+            <p class="lead">The terms for using MQTT Nova, including Broker, multi-broker Client, and Studio. Read about permitted use, your responsibilities, and the services you connect.</p>
+            <p class="updated">Last updated: <time datetime="2026-10-24">October 24, 2026</time></p>
+        </header>
+        <details class="mobile-contents">
+            <summary>On this page</summary>
+            <nav aria-label="Page contents">
+                <ol>
+                    <li><a href="#section-01">Acceptance of Terms</a></li>
+                        <li><a href="#section-02">License Grant</a></li>
+                        <li><a href="#section-03">Intended Use</a></li>
+                        <li><a href="#section-04">User Responsibilities</a></li>
+                        <li><a href="#section-05">Prohibited Uses</a></li>
+                        <li><a href="#section-06">Security Disclaimer</a></li>
+                        <li><a href="#section-07">Intellectual Property</a></li>
+                        <li><a href="#section-08">Third-Party Devices and Services</a></li>
+                        <li><a href="#section-09">Disclaimer of Warranties</a></li>
+                        <li><a href="#section-10">Limitation of Liability</a></li>
+                        <li><a href="#section-11">Indemnification</a></li>
+                        <li><a href="#section-12">Modifications to the App</a></li>
+                        <li><a href="#section-13">Changes to Terms</a></li>
+                        <li><a href="#section-14">Termination</a></li>
+                        <li><a href="#section-15">Governing Law</a></li>
+                        <li><a href="#section-16">Severability</a></li>
+                        <li><a href="#section-17">Contact Us</a></li>
+                </ol>
+            </nav>
+        </details>
+        <div class="document-layout">
+            <aside class="document-contents">
+                <nav aria-label="On this page">
+                    <h2>On this page</h2>
+                    <ol>
+                        <li><a href="#section-01">Acceptance of Terms</a></li>
+                        <li><a href="#section-02">License Grant</a></li>
+                        <li><a href="#section-03">Intended Use</a></li>
+                        <li><a href="#section-04">User Responsibilities</a></li>
+                        <li><a href="#section-05">Prohibited Uses</a></li>
+                        <li><a href="#section-06">Security Disclaimer</a></li>
+                        <li><a href="#section-07">Intellectual Property</a></li>
+                        <li><a href="#section-08">Third-Party Devices and Services</a></li>
+                        <li><a href="#section-09">Disclaimer of Warranties</a></li>
+                        <li><a href="#section-10">Limitation of Liability</a></li>
+                        <li><a href="#section-11">Indemnification</a></li>
+                        <li><a href="#section-12">Modifications to the App</a></li>
+                        <li><a href="#section-13">Changes to Terms</a></li>
+                        <li><a href="#section-14">Termination</a></li>
+                        <li><a href="#section-15">Governing Law</a></li>
+                        <li><a href="#section-16">Severability</a></li>
+                        <li><a href="#section-17">Contact Us</a></li>
+                    </ol>
+                </nav>
+            </aside>
+            <article class="document-body" aria-label="Terms of Service">
+                <section class="document-section" id="section-01">
+<h2>1. Acceptance of Terms</h2>
             <p>By downloading, installing, or using MQTT Nova ("the App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
-        </div>
-
-        <div class="section">
-            <h2>2. License Grant</h2>
+                </section>
+                <section class="document-section" id="section-02">
+<h2>2. License Grant</h2>
             <p>MQTT Nova grants you a personal, non-exclusive, non-transferable, revocable license to use the application on your devices for personal and commercial use in home automation and IoT applications, subject to these Terms.</p>
-        </div>
-
-        <div class="section">
-            <h2>3. Intended Use</h2>
+                </section>
+                <section class="document-section" id="section-03">
+<h2>3. Intended Use</h2>
             <p>MQTT Nova combines a local MQTT Broker, a Client for connecting to multiple brokers, and Studio dashboards, visualisations, and controls for:</p>
             <ul>
                 <li>Home automation systems</li>
@@ -389,10 +99,9 @@
                 <li>Development and testing of MQTT-based applications</li>
             </ul>
             <p>Use the App only with networks, brokers, and devices you are authorised to access. Client connections may use local or internet brokers chosen by you. Studio displays configured MQTT sources and can publish commands to configured brokers and topics.</p>
-        </div>
-
-        <div class="section">
-            <h2>4. User Responsibilities</h2>
+                </section>
+                <section class="document-section" id="section-04">
+<h2>4. User Responsibilities</h2>
             <p>As a user of MQTT Nova, you are responsible for:</p>
             <ul>
                 <li>Securing your local network and connected devices</li>
@@ -405,10 +114,9 @@
                 <li>Monitoring resource usage on your device</li>
             </ul>
             <p>Dashboard observations and calculations are visualisation tools. Validate readings and control actions before relying on them for critical decisions or operating connected equipment.</p>
-        </div>
-
-        <div class="section">
-            <h2>5. Prohibited Uses</h2>
+                </section>
+                <section class="document-section" id="section-05">
+<h2>5. Prohibited Uses</h2>
             <p>You agree NOT to use MQTT Nova to:</p>
             <ul>
                 <li>Operate public or internet-facing MQTT services without proper security measures</li>
@@ -419,10 +127,9 @@
                 <li>Reverse engineer, decompile, or disassemble the App</li>
                 <li>Remove or modify any proprietary notices or labels</li>
             </ul>
-        </div>
-
-        <div class="section">
-            <h2>6. Security Disclaimer</h2>
+                </section>
+                <section class="document-section" id="section-06">
+<h2>6. Security Disclaimer</h2>
             <p>MQTT Nova provides configurable authentication and encrypted transport options. However:</p>
             <ul>
                 <li>The Broker offers standard and TLS-enabled endpoints; the Client supports TCP, TLS, WebSocket, and secure WebSocket transports</li>
@@ -432,15 +139,13 @@
                 <li>We recommend not exposing the broker to the public internet</li>
             </ul>
             <p>The App stores MQTT history locally with a configurable database storage budget. Oldest records may be removed when that budget is reached, and bounded capture queues mean history is not guaranteed to contain every message. You can delete individual records or all stored history from Studio's Database screen. Clearing live activity or removing a Client profile does not delete stored history. See the <a href="privacy-policy.html">Privacy Policy</a> for data practices and controls.</p>
-        </div>
-
-        <div class="section">
-            <h2>7. Intellectual Property</h2>
+                </section>
+                <section class="document-section" id="section-07">
+<h2>7. Intellectual Property</h2>
             <p>MQTT Nova and its original content, features, and functionality are owned by the developer and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws, except for third-party components governed by their respective licences. Applicable third-party notices remain available in the App. The MQTT protocol is an open standard maintained by OASIS.</p>
-        </div>
-
-        <div class="section">
-            <h2>8. Third-Party Devices and Services</h2>
+                </section>
+                <section class="document-section" id="section-08">
+<h2>8. Third-Party Devices and Services</h2>
             <p>The App allows you to connect third-party IoT devices and brokers, including brokers on the internet. Optional RSS/Atom feeds, remote images, voice alerts, email feedback, and advertising involve the relevant content, text-to-speech, email, or advertising providers. These services have their own terms and privacy policies. We:</p>
             <ul>
                 <li>Are not responsible for the functionality or security of connected devices</li>
@@ -448,10 +153,9 @@
                 <li>Are not liable for any damages arising from device malfunctions or security issues</li>
             </ul>
             <p>Your interactions with third-party devices, brokers, and services are between you and the relevant manufacturer or service provider. Review their terms and policies before sending credentials, message content, or commands.</p>
-        </div>
-
-        <div class="section">
-            <h2>9. Disclaimer of Warranties</h2>
+                </section>
+                <section class="document-section" id="section-09">
+<h2>9. Disclaimer of Warranties</h2>
             <p>MQTT Nova is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied, including but not limited to:</p>
             <ul>
                 <li>Warranties of merchantability, fitness for a particular purpose, or non-infringement</li>
@@ -459,10 +163,9 @@
                 <li>Warranties regarding the reliability or availability of broker connections, stored history, or dashboard observations</li>
                 <li>Warranties that the App will meet your specific requirements</li>
             </ul>
-        </div>
-
-        <div class="section">
-            <h2>10. Limitation of Liability</h2>
+                </section>
+                <section class="document-section" id="section-10">
+<h2>10. Limitation of Liability</h2>
             <p>To the maximum extent permitted by applicable law, MQTT Nova and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to:</p>
             <ul>
                 <li>Loss of data, messages, or configurations</li>
@@ -471,10 +174,9 @@
                 <li>Business interruption or operational failures</li>
                 <li>Any damages arising from your use or inability to use the App</li>
             </ul>
-        </div>
-
-        <div class="section">
-            <h2>11. Indemnification</h2>
+                </section>
+                <section class="document-section" id="section-11">
+<h2>11. Indemnification</h2>
             <p>You agree to indemnify, defend, and hold harmless MQTT Nova and its developers from any claims, damages, liabilities, costs, and expenses (including legal fees) arising from:</p>
             <ul>
                 <li>Your use of the App</li>
@@ -482,47 +184,45 @@
                 <li>Your violation of any rights of another party</li>
                 <li>Security incidents resulting from your configuration choices</li>
             </ul>
-        </div>
-
-        <div class="section">
-            <h2>12. Modifications to the App</h2>
+                </section>
+                <section class="document-section" id="section-12">
+<h2>12. Modifications to the App</h2>
             <p>We reserve the right to modify, suspend, or discontinue the App (or any part thereof) at any time, with or without notice, for any reason. We shall not be liable to you or any third party for any modification, suspension, or discontinuation of the App.</p>
-        </div>
-
-        <div class="section">
-            <h2>13. Changes to Terms</h2>
+                </section>
+                <section class="document-section" id="section-13">
+<h2>13. Changes to Terms</h2>
             <p>We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting to this page. Your continued use of the App after changes are posted constitutes your acceptance of the modified Terms.</p>
-        </div>
-
-        <div class="section">
-            <h2>14. Termination</h2>
+                </section>
+                <section class="document-section" id="section-14">
+<h2>14. Termination</h2>
             <p>We may terminate or suspend your access to the App immediately, without prior notice or liability, for any reason, including if you breach these Terms. Upon termination, your right to use the App will immediately cease.</p>
-        </div>
-
-        <div class="section">
-            <h2>15. Governing Law</h2>
+                </section>
+                <section class="document-section" id="section-15">
+<h2>15. Governing Law</h2>
             <p>These Terms shall be governed by and construed in accordance with the laws of your jurisdiction, without regard to conflict of law provisions.</p>
-        </div>
-
-        <div class="section">
-            <h2>16. Severability</h2>
+                </section>
+                <section class="document-section" id="section-16">
+<h2>16. Severability</h2>
             <p>If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.</p>
-        </div>
-
-        <div class="section">
-            <h2>17. Contact Us</h2>
+                </section>
+                <section class="document-section" id="section-17">
+<h2>17. Contact Us</h2>
             <p>If you have any questions, concerns, or disputes regarding these Terms of Service, please contact us at:</p>
             <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
+                </section>
+            </article>
         </div>
-
-        <div class="footer">
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
             <p>&copy; 2026 MQTT Nova. All rights reserved.</p>
-            <div class="footer-links">
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html">Legal</a>
                 <a href="privacy-policy.html">Privacy Policy</a>
-                <span style="color: rgba(255, 255, 255, 0.3);">|</span>
-                <a href="index.html">Home</a>
-            </div>
+                <a href="terms-of-service.html" aria-current="page">Terms of Service</a>
+                <a class="nav-contact" href="mailto:ahmedd.chebbi@gmail.com">Contact</a>
+            </nav>
         </div>
-    </div>
+    </footer>
 </body>
 </html>

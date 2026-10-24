@@ -2,241 +2,69 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MQTT Nova - Legal Documents</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="Privacy, terms, and contact information for MQTT Nova: Broker, multi-broker Client, and Studio on Android.">
+    <title>Legal & Privacy | MQTT Nova</title>
     <link rel="icon" type="image/png" href="icon.png">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #0f0f1a;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            color: #FFFFFF;
-        }
-
-        .container {
-            max-width: 600px;
-            width: 100%;
-        }
-
-        .header-section {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .logo-image {
-            width: 160px;
-            height: 160px;
-            object-fit: contain;
-            margin: 0 auto 20px;
-            display: block;
-            border-radius: 20px;
-        }
-
-        .logo {
-            font-size: 2.8em;
-            font-weight: 700;
-            margin-bottom: 8px;
-            letter-spacing: -1.2px;
-            color: #FFFFFF;
-        }
-
-        .tagline {
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 1.05em;
-            margin-bottom: 6px;
-            font-weight: 400;
-            letter-spacing: -0.2px;
-        }
-
-        .subtitle {
-            color: rgba(255, 255, 255, 0.45);
-            font-size: 0.9em;
-            font-weight: 400;
-            letter-spacing: -0.2px;
-        }
-
-        .links-card {
-            background: rgba(26, 26, 36, 0.95);
-            border-radius: 16px;
-            padding: 24px;
-            margin-bottom: 32px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .card-title {
-            font-size: 1.1em;
-            font-weight: 600;
-            color: #FFFFFF;
-            margin-bottom: 20px;
-            letter-spacing: -0.4px;
-        }
-
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        a.btn {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 18px 20px;
-            background: rgba(255, 255, 255, 0.06);
-            color: #FFFFFF;
-            text-decoration: none;
-            border-radius: 12px;
-            font-size: 1em;
-            font-weight: 500;
-            transition: all 0.2s ease;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            letter-spacing: -0.3px;
-        }
-
-        a.btn:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(255, 255, 255, 0.15);
-            transform: translateY(-1px);
-        }
-
-        a.btn:active {
-            transform: translateY(0);
-        }
-
-        .btn-icon {
-            font-size: 1.2em;
-            opacity: 0.6;
-        }
-
-        .footer {
-            text-align: center;
-            color: rgba(255, 255, 255, 0.4);
-            font-size: 0.85em;
-        }
-
-        .footer p {
-            margin-bottom: 6px;
-        }
-
-        .footer a {
-            color: rgba(255, 255, 255, 0.5);
-            text-decoration: none;
-            font-weight: 400;
-            transition: color 0.2s;
-        }
-
-        .footer a:hover {
-            color: rgba(255, 255, 255, 0.7);
-        }
-
-        /* Tablet styles (768px - 1024px) */
-        @media (max-width: 1024px) {
-            .logo-image {
-                width: 140px;
-                height: 140px;
-            }
-        }
-
-        /* Mobile phone styles (< 768px) */
-        @media (max-width: 768px) {
-            body {
-                padding: 16px;
-            }
-
-            .logo-image {
-                width: 120px;
-                height: 120px;
-                margin-bottom: 16px;
-            }
-
-            .logo {
-                font-size: 2.2em;
-            }
-
-            .tagline {
-                font-size: 1em;
-            }
-
-            .subtitle {
-                font-size: 0.85em;
-            }
-
-            .links-card {
-                padding: 20px;
-            }
-
-            .card-title {
-                font-size: 1.05em;
-            }
-
-            a.btn {
-                padding: 16px 18px;
-                font-size: 0.95em;
-            }
-
-            .footer {
-                font-size: 0.8em;
-            }
-        }
-
-        /* Small mobile phones (< 480px) */
-        @media (max-width: 480px) {
-            body {
-                padding: 12px;
-            }
-
-            .logo-image {
-                width: 100px;
-                height: 100px;
-            }
-
-            .logo {
-                font-size: 1.9em;
-            }
-
-            .links-card {
-                padding: 18px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="legal.css">
 </head>
 <body>
-    <div class="container">
-        <div class="header-section">
-            <img src="mqtt-nova-logo.png" alt="MQTT Nova Logo" class="logo-image">
-            <h1 class="logo">MQTT Nova</h1>
-            <p class="tagline">MQTT Broker, multi-broker Client, and Studio for Android</p>
-            <p class="subtitle">Legal Documents & Policies</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="brand" href="index.html" aria-label="MQTT Nova legal home">
+                <img src="icon.png" width="36" height="36" alt="">
+                <span>MQTT Nova</span>
+            </a>
+            <nav class="site-nav" aria-label="Legal navigation">
+                <a href="privacy-policy.html">Privacy</a>
+                <a href="terms-of-service.html">Terms</a>
+                <a class="nav-contact" href="mailto:ahmedd.chebbi@gmail.com">Contact</a>
+            </nav>
         </div>
-
-        <div class="links-card">
-            <h2 class="card-title">Legal Information</h2>
-            <div class="links">
-                <a href="privacy-policy.html" class="btn">
-                    <span>Privacy Policy</span>
-                    <span class="btn-icon">&#8594;</span>
-                </a>
-                <a href="terms-of-service.html" class="btn">
-                    <span>Terms of Service</span>
-                    <span class="btn-icon">&#8594;</span>
-                </a>
-            </div>
-        </div>
-
-        <div class="footer">
+    </header>
+    <main id="main" class="page landing" tabindex="-1">
+        <header class="hero">
+            <p class="eyebrow">MQTT Nova / Legal</p>
+            <h1>Legal &amp; privacy.</h1>
+            <p class="lead">The information behind your experience. Learn how MQTT Nova handles data and explore the terms for using Broker, Client, and Studio.</p>
+        </header>
+        <section class="policy-links" aria-label="Legal documents">
+            <a class="policy-link" href="privacy-policy.html">
+                <span class="link-index" aria-hidden="true">01</span>
+                <div>
+                    <h2>Privacy Policy</h2>
+                    <p>Connections, local history, your choices, and the services you use.</p>
+                </div>
+                <span class="link-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="policy-link" href="terms-of-service.html">
+                <span class="link-index" aria-hidden="true">02</span>
+                <div>
+                    <h2>Terms of Service</h2>
+                    <p>The terms and responsibilities that apply to MQTT Nova.</p>
+                </div>
+                <span class="link-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+        </section>
+        <section class="contact-section" aria-labelledby="contact-heading">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-heading">Questions about MQTT Nova?</h2>
+            <a class="contact-email" href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a>
+            <p>Broker. Client. Studio. For Android.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
             <p>&copy; 2026 MQTT Nova. All rights reserved.</p>
-            <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html" aria-current="page">Legal</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-of-service.html">Terms of Service</a>
+                <a class="nav-contact" href="mailto:ahmedd.chebbi@gmail.com">Contact</a>
+            </nav>
         </div>
-    </div>
+    </footer>
 </body>
 </html>

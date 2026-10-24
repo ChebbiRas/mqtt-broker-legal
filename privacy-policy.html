@@ -2,283 +2,78 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="dark">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
     <meta name="description" content="Privacy Policy for MQTT Nova: MQTT Broker, multi-broker Client, and Studio on Android.">
     <title>Privacy Policy | MQTT Nova</title>
     <link rel="icon" type="image/png" href="icon.png">
-    <style>
-        :root {
-            color-scheme: dark;
-            --background: #090b0f;
-            --text: #f5f7fb;
-            --muted: #9ca6b5;
-            --quiet: #697485;
-            --accent: #45c7ff;
-            --accent-strong: #2b8cff;
-            --content-width: 880px;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            min-height: 100vh;
-            background:
-                radial-gradient(circle at 74% 5%, rgba(43, 140, 255, 0.13), transparent 30rem),
-                var(--background);
-            color: var(--text);
-            font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 17px;
-            line-height: 1.75;
-            text-rendering: optimizeLegibility;
-        }
-
-        a {
-            color: var(--text);
-            text-decoration-color: var(--accent);
-            text-decoration-thickness: 2px;
-            text-underline-offset: 4px;
-        }
-
-        a:hover,
-        a:focus-visible {
-            color: var(--accent);
-        }
-
-        .topbar,
-        main,
-        footer {
-            width: min(calc(100% - 48px), var(--content-width));
-            margin-inline: auto;
-        }
-
-        .topbar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding-block: 28px;
-        }
-
-        .back-link {
-            color: var(--muted);
-            font-size: 0.86rem;
-            font-weight: 750;
-            letter-spacing: 0.08em;
-            text-decoration: none;
-            text-transform: uppercase;
-        }
-
-        .product-name {
-            color: var(--quiet);
-            font-size: 0.78rem;
-            font-weight: 800;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-        }
-
-        .hero {
-            min-height: 72vh;
-            display: grid;
-            align-content: center;
-            padding-block: 48px 112px;
-        }
-
-        .logo {
-            width: clamp(150px, 25vw, 230px);
-            height: auto;
-            margin-bottom: 34px;
-            object-fit: contain;
-        }
-
-        .eyebrow,
-        .section-number {
-            color: var(--accent);
-            font-size: 0.76rem;
-            font-weight: 850;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-        }
-
-        h1 {
-            max-width: 760px;
-            margin-block: 14px 24px;
-            font-size: clamp(3.4rem, 10vw, 7rem);
-            font-weight: 900;
-            letter-spacing: -0.075em;
-            line-height: 0.9;
-        }
-
-        .lead {
-            max-width: 680px;
-            color: #c4cad4;
-            font-size: clamp(1.05rem, 2vw, 1.28rem);
-            font-weight: 560;
-            line-height: 1.55;
-        }
-
-        .updated {
-            margin-top: 34px;
-            color: var(--quiet);
-            font-size: 0.82rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        section {
-            display: grid;
-            grid-template-columns: 88px minmax(0, 1fr);
-            gap: 22px;
-            padding-block: 58px;
-        }
-
-        .section-copy {
-            min-width: 0;
-        }
-
-        h2 {
-            margin-bottom: 22px;
-            font-size: clamp(1.8rem, 4vw, 3rem);
-            font-weight: 860;
-            letter-spacing: -0.045em;
-            line-height: 1.05;
-        }
-
-        h3 {
-            margin-block: 30px 10px;
-            color: var(--text);
-            font-size: 1rem;
-            font-weight: 820;
-            letter-spacing: -0.01em;
-        }
-
-        p,
-        li {
-            color: var(--muted);
-        }
-
-        p + p {
-            margin-top: 18px;
-        }
-
-        ul {
-            margin-top: 16px;
-            padding-left: 1.2rem;
-        }
-
-        li {
-            margin-block: 9px;
-            padding-left: 8px;
-        }
-
-        li::marker {
-            color: var(--accent);
-        }
-
-        strong {
-            color: var(--text);
-            font-weight: 780;
-        }
-
-        footer {
-            padding-block: 72px 44px;
-            color: var(--quiet);
-            font-size: 0.85rem;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px 28px;
-            margin-bottom: 16px;
-        }
-
-        @media (max-width: 680px) {
-            body {
-                font-size: 16px;
-            }
-
-            .topbar,
-            main,
-            footer {
-                width: min(calc(100% - 32px), var(--content-width));
-            }
-
-            .topbar {
-                padding-block: 22px;
-            }
-
-            .product-name {
-                display: none;
-            }
-
-            .hero {
-                min-height: 66vh;
-                padding-block: 38px 76px;
-            }
-
-            h1 {
-                font-size: clamp(3.25rem, 18vw, 5rem);
-            }
-
-            section {
-                grid-template-columns: 1fr;
-                gap: 12px;
-                padding-block: 44px;
-            }
-
-            .section-number {
-                font-size: 0.7rem;
-            }
-
-            footer {
-                padding-top: 54px;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="legal.css">
 </head>
 <body>
-    <header class="topbar">
-        <a class="back-link" href="index.html" aria-label="Back to MQTT Nova">&larr; Back</a>
-        <span class="product-name">MQTT Nova</span>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="brand" href="index.html" aria-label="MQTT Nova legal home">
+                <img src="icon.png" width="36" height="36" alt="">
+                <span>MQTT Nova</span>
+            </a>
+            <nav class="site-nav" aria-label="Legal navigation">
+                <a href="privacy-policy.html" aria-current="page">Privacy</a>
+                <a href="terms-of-service.html">Terms</a>
+                <a class="nav-contact" href="mailto:ahmedd.chebbi@gmail.com">Contact</a>
+            </nav>
+        </div>
     </header>
-
-    <main>
+    <main id="main" class="page document" tabindex="-1">
         <header class="hero">
-            <img class="logo" src="mqtt-nova-logo.png" alt="MQTT Nova logo">
-            <p class="eyebrow">Privacy &amp; data</p>
+            <p class="eyebrow">MQTT Nova / Privacy &amp; data</p>
             <h1>Privacy Policy</h1>
             <p class="lead">This policy explains how MQTT Nova processes MQTT connections, local history, and Studio dashboards, and how optional external content, voice, support, and advertising services handle data.</p>
-            <p class="updated">Effective and last updated: October 24, 2026</p>
+            <p class="updated">Effective and last updated: <time datetime="2026-10-24">October 24, 2026</time></p>
         </header>
-
-        <section>
-            <p class="section-number">01</p>
-            <div class="section-copy">
-                <h2>Scope</h2>
+        <details class="mobile-contents">
+            <summary>On this page</summary>
+            <nav aria-label="Page contents">
+                <ol>
+                    <li><a href="#section-01">Scope</a></li>
+                        <li><a href="#section-02">Local app data and MQTT history</a></li>
+                        <li><a href="#section-03">MQTT and optional external communication</a></li>
+                        <li><a href="#section-04">Google Mobile Ads</a></li>
+                        <li><a href="#section-05">Permissions</a></li>
+                        <li><a href="#section-06">Choices and controls</a></li>
+                        <li><a href="#section-07">Security and retention</a></li>
+                        <li><a href="#section-08">Children</a></li>
+                        <li><a href="#section-09">Changes</a></li>
+                        <li><a href="#section-10">Contact</a></li>
+                </ol>
+            </nav>
+        </details>
+        <div class="document-layout">
+            <aside class="document-contents">
+                <nav aria-label="On this page">
+                    <h2>On this page</h2>
+                    <ol>
+                        <li><a href="#section-01">Scope</a></li>
+                        <li><a href="#section-02">Local app data and MQTT history</a></li>
+                        <li><a href="#section-03">MQTT and optional external communication</a></li>
+                        <li><a href="#section-04">Google Mobile Ads</a></li>
+                        <li><a href="#section-05">Permissions</a></li>
+                        <li><a href="#section-06">Choices and controls</a></li>
+                        <li><a href="#section-07">Security and retention</a></li>
+                        <li><a href="#section-08">Children</a></li>
+                        <li><a href="#section-09">Changes</a></li>
+                        <li><a href="#section-10">Contact</a></li>
+                    </ol>
+                </nav>
+            </aside>
+            <article class="document-body" aria-label="Privacy Policy">
+                <section class="document-section" id="section-01">
+<h2>Scope</h2>
                 <p>This Privacy Policy applies to the MQTT Nova Android application, package name <strong>com.mqttnova.broker</strong>, provided by Raschebbi ("we", "us", or "the developer").</p>
                 <p>MQTT Nova combines a local MQTT Broker, a Client for connecting to multiple brokers chosen by the user, and Studio dashboards, visualisations, and controls. These core features do not require an MQTT Nova account and do not upload broker profiles, dashboard configurations, or MQTT message content to a server operated by us. Connections to selected brokers and the optional third-party services described below involve network communication.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">02</p>
-            <div class="section-copy">
-                <h2>Local app data and MQTT history</h2>
+                </section>
+                <section class="document-section" id="section-02">
+<h2>Local app data and MQTT history</h2>
                 <p>To provide its core functionality, the app processes the following information locally on the Android device:</p>
                 <ul>
                     <li>Broker settings, ports, authentication settings, alert rules, and app preferences;</li>
@@ -291,25 +86,17 @@
                 </ul>
                 <p>This information supports connections, message routing and inspection, Auto Detect, dashboard visualisation, configured controls, alerts, and saved settings. Client passwords are stored using Android's secure credential storage. Ordinary profile metadata, including broker addresses and usernames, is stored separately in app-local storage.</p>
                 <p>MQTT history is stored in a local SQLite database with a configurable storage budget. The default budget is 2 GiB for the database file; temporary SQLite journal files may use additional space during writes. Oldest records may be removed as the budget is reached. Capture queues are bounded, so history is not guaranteed to be a complete archive of every message.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">03</p>
-            <div class="section-copy">
-                <h2>MQTT and optional external communication</h2>
+                </section>
+                <section class="document-section" id="section-03">
+<h2>MQTT and optional external communication</h2>
                 <p>The local Broker accepts connections from MQTT clients. The Client connects to the local or internet brokers selected by the user. Connecting, subscribing, or publishing exchanges connection information, configured credentials, topics, and payloads with the selected broker and its authorised recipients. Studio controls can publish commands to their configured broker and topic. These MQTT transfers are not sent to the developer as part of the core app features. Third-party brokers handle data under their own policies.</p>
                 <p>The Broker offers standard and TLS-enabled endpoints, and the Client supports TCP, TLS, WebSocket, and secure WebSocket transports. Standard MQTT and WebSocket traffic is not transport-encrypted. Encryption depends on the selected transport and certificate configuration; use TLS-enabled connections with appropriate certificate trust for confidential traffic.</p>
                 <p>Optional RSS/Atom feeds and remote images are requested from the providers configured by the user. Those providers receive ordinary network-request information, such as the device's IP address. Links opened by the user are handled by the selected browser or external application.</p>
                 <p>Optional voice alerts use the installed Android text-to-speech engine. Depending on the selected engine and voice, alert text may be processed by that provider's online services. Alert text can include configured MQTT topics or message content.</p>
                 <p>Feedback opens the user's email application with the message they enter and app-version, build-version, and Android-version information. The user chooses whether to send it through their email provider. Information included in a sent support message is received at the contact address below.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">04</p>
-            <div class="section-copy">
-                <h2>Google Mobile Ads</h2>
+                </section>
+                <section class="document-section" id="section-04">
+<h2>Google Mobile Ads</h2>
                 <p>The app integrates the <strong>Google Mobile Ads SDK (AdMob)</strong> to load and display advertising, including interstitial and rewarded advertising. Google provides this third-party service and processes data under its own policies.</p>
                 <p>The app uses Google's consent platform to obtain advertising privacy information. When that platform permits ad requests, the app can initialise the Mobile Ads SDK and preload ads before an ad is displayed. Consent requests and permitted ad loading can therefore involve communication with Google even when no ad is currently visible.</p>
                 <p>According to Google's Mobile Ads SDK disclosure, the SDK automatically collects and shares:</p>
@@ -321,73 +108,53 @@
                 </ul>
                 <p>Google uses this data for <strong>advertising or marketing, analytics, and fraud prevention, security, and compliance</strong>. Data handled by the Google Mobile Ads SDK is encrypted in transit using TLS. Google's processing, retention, and deletion practices are governed by Google's policies.</p>
                 <p>More information is available in Google's <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Google Play data disclosure for Mobile Ads</a> and <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">05</p>
-            <div class="section-copy">
-                <h2>Permissions</h2>
+                </section>
+                <section class="document-section" id="section-05">
+<h2>Permissions</h2>
                 <h3>Network access</h3>
                 <p>Internet, network-state, Wi-Fi-state, and foreground-service permissions support the local Broker, connections to selected brokers, network status, configured background operation, optional external content, and advertising services.</p>
                 <h3>Location permission for Wi-Fi name</h3>
                 <p>On Android versions that restrict access to Wi-Fi information, the app may request precise location permission solely to read and display the connected Wi-Fi network name (SSID). The app does not use this permission to request GPS coordinates, and it does not send the SSID to the developer. Users may deny this optional permission; the Wi-Fi name may then be unavailable while core broker functionality remains available.</p>
                 <h3>Notifications and device operation</h3>
                 <p>Notification, wake-lock, and boot permissions support Broker and Client status notifications and user-configured background operation. These permissions are not used to create a developer-controlled user profile.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">06</p>
-            <div class="section-copy">
-                <h2>Choices and controls</h2>
+                </section>
+                <section class="document-section" id="section-06">
+<h2>Choices and controls</h2>
                 <p>Users can stop the Broker, disconnect Client connections, and remove saved Client profiles. Studio's Database screen allows deletion of individual history records or all stored MQTT history and adjustment of the history storage budget. Clearing live message activity or removing a Client profile does not delete its stored history; use the Database controls for that purpose.</p>
                 <p>Advertising privacy choices can be reopened through <strong>Privacy choices</strong> in app Settings or <strong>Manage privacy</strong> in Client Settings when Google's consent platform makes those options available. Android also provides controls to reset or delete the advertising ID. Google advertising and personalization controls are available through <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a> and the device's Google settings.</p>
                 <p>Users may clear app-local data through Android settings or uninstall the app. MQTT Nova does not provide user accounts. We therefore do not hold MQTT Nova account data that can be deleted through an account-deletion request. Questions about this policy or information voluntarily sent to us can be directed to the contact address below.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">07</p>
-            <div class="section-copy">
-                <h2>Security and retention</h2>
+                </section>
+                <section class="document-section" id="section-07">
+<h2>Security and retention</h2>
                 <p>We use the security controls provided by Android and use encrypted transport for data sent by the Google Mobile Ads SDK. No method of storage or network transmission is completely secure. Users are responsible for securing their devices and networks, choosing appropriate broker credentials, and selecting TLS-enabled connections where appropriate.</p>
                 <p>Local settings remain until changed, cleared, or removed. Stored MQTT history remains until deleted or removed under the database's storage budget; deleting records removes them from the app's history and is not a promise of secure physical erasure. Android backup or device-transfer settings may affect which ordinary settings are retained or restored. Third-party retention and deletion are governed by the relevant broker, content, voice, email, or advertising provider's policies.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">08</p>
-            <div class="section-copy">
-                <h2>Children</h2>
+                </section>
+                <section class="document-section" id="section-08">
+<h2>Children</h2>
                 <p>MQTT Nova is a technical network utility and is not directed to children under 13 or the minimum age required in their country. We do not knowingly ask children to provide personal information directly to us.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">09</p>
-            <div class="section-copy">
-                <h2>Changes</h2>
+                </section>
+                <section class="document-section" id="section-09">
+<h2>Changes</h2>
                 <p>We may update this policy when the app, its SDKs, or legal requirements change. The effective date at the top of this page will identify the latest version. Material changes will be reflected in the app's public disclosures where required.</p>
-            </div>
-        </section>
-
-        <section>
-            <p class="section-number">10</p>
-            <div class="section-copy">
-                <h2>Contact</h2>
+                </section>
+                <section class="document-section" id="section-10">
+<h2>Contact</h2>
                 <p>For questions about this policy or the app's privacy practices, contact:</p>
                 <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
-            </div>
-        </section>
+                </section>
+            </article>
+        </div>
     </main>
-
-    <footer>
-        <nav class="footer-links" aria-label="Legal links">
-            <a href="terms-of-service.html">Terms of Service</a>
-            <a href="index.html">MQTT Nova</a>
-        </nav>
-        <p>&copy; 2026 MQTT Nova. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <p>&copy; 2026 MQTT Nova. All rights reserved.</p>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html">Legal</a>
+                <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+                <a href="terms-of-service.html">Terms of Service</a>
+                <a class="nav-contact" href="mailto:ahmedd.chebbi@gmail.com">Contact</a>
+            </nav>
+        </div>
     </footer>
 </body>
 </html>
